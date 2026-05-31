@@ -81,10 +81,10 @@ export default function ContactSection() {
         <div className="mb-14">
           <SectionLabel text="Get In Touch" />
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-syne font-extrabold text-white tracking-tight leading-tight mt-3">
-            Let's Start a <span className="text-gradient-primary">Conversation</span>
+            Let&apos;s Start a <span className="text-gradient-primary">Conversation</span>
           </h2>
           <p className="text-text-muted font-dmSans text-base mt-4 max-w-2xl leading-relaxed">
-            Scaling DTC channels or auditing server pixels? Fill the form below and I'll get back to you within 24 hours.
+            Scaling DTC channels or auditing server pixels? Fill the form below and I&apos;ll get back to you within 24 hours.
           </p>
         </div>
 

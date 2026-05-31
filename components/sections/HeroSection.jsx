@@ -123,7 +123,7 @@ export default function HeroSection() {
             {/* Heading */}
             <motion.div variants={itemVariants} className="flex flex-col gap-2">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-syne font-extrabold text-white tracking-tight leading-[1.05]">
-                Hi, I'm{" "}
+                Hi, I&apos;m{" "}
                 <span className="text-gradient-primary">Redwanul</span>
               </h1>
               {/* Fixed-height typing line — stays on exactly 1 line */}

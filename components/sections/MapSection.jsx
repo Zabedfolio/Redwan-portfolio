@@ -110,7 +110,7 @@ export default function MapSection() {
               </div>
               <div>
                 <p className="text-xs font-syne font-bold text-white">Redwanul Haque</p>
-                <p className="text-[10px] font-dmSans text-text-muted">Banker's Park, Chattogram</p>
+                <p className="text-[10px] font-dmSans text-text-muted">Banker&apos;s Park, Chattogram</p>
               </div>
             </div>
           </motion.div>

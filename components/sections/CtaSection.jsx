@@ -27,11 +27,11 @@ export default function CtaSection() {
           <div className="flex flex-col gap-4">
             <SectionLabel text="Ready to Scale?" className="justify-center" />
             <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-syne font-extrabold text-white tracking-tight leading-tight">
-              Let's grow your brand{" "}
+              Let&apos;s grow your brand{" "}
               <span className="text-gradient-primary">together</span>
             </h2>
             <p className="text-text-muted font-dmSans text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-              Whether you need to scale ad spend, audit tracking setups, or build full-funnel marketing systems — I'm here to help you achieve predictable, data-backed growth.
+              Whether you need to scale ad spend, audit tracking setups, or build full-funnel marketing systems — I&apos;m here to help you achieve predictable, data-backed growth.
             </p>
           </div>
 

@@ -41,7 +41,7 @@ export default function ThankYouPage() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-text-muted font-dmSans text-base leading-relaxed"
           >
-            Thank you for selecting a growth package. I am already preparing your accounts diagnostics brief. Let's align details to start scaling.
+            Thank you for selecting a growth package. I am already preparing your accounts diagnostics brief. Let&apos;s align details to start scaling.
           </motion.p>
 
           {/* Guidelines box */}

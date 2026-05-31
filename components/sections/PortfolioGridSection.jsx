@@ -140,7 +140,7 @@ export default function PortfolioGridSection() {
                 <div>
                   <h3 className="text-xl font-syne font-bold text-white">No Case Studies Found</h3>
                   <p className="text-sm font-dmSans text-text-muted mt-1.5 max-w-sm">
-                    There are currently no featured records under the category "{activeTab}". Try choosing another tab.
+                    There are currently no featured records under the category &quot;{activeTab}&quot;. Try choosing another tab.
                   </p>
                 </div>
               </motion.div>

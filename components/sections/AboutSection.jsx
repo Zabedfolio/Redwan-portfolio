@@ -54,7 +54,7 @@ export default function AboutSection() {
               <div className="absolute top-0 right-0 w-40 h-40 bg-primary/5 blur-3xl rounded-full pointer-events-none" />
               <div className="relative z-10 flex flex-col gap-4 font-dmSans text-text-muted text-base leading-relaxed">
                 <p>
-                  I'm <strong className="text-white font-semibold">Redwanul Haque</strong>, a Media Buyer & Web Analytics Expert specialized in engineering high-growth funnels for Direct-to-Consumer (DTC) brands. My work resolves entirely around metrics, structured testing, and rock-solid technical foundations.
+                  I&apos;m <strong className="text-white font-semibold">Redwanul Haque</strong>, a Media Buyer & Web Analytics Expert specialized in engineering high-growth funnels for Direct-to-Consumer (DTC) brands. My work resolves entirely around metrics, structured testing, and rock-solid technical foundations.
                 </p>
                 <p>
                   Instead of assumptions or guesswork, I audit attribution structures surgically — using server-side tracking matrices, Google Tag Manager node loops, and Conversions APIs to track <strong className="text-white font-semibold">98% of customer conversion cycles</strong> accurately.
