@@ -29,6 +29,16 @@
   ::-webkit-scrollbar-thumb:hover {
     background: #6366F1;
   }
+
+  /* Hide default cursor on desktop screens for custom cursor experience */
+  @media (pointer: fine) {
+    html, body, 
+    a, button, [role="button"], 
+    input, textarea, select, 
+    .cursor-pointer, [onclick] {
+      cursor: none !important;
+    }
+  }
 }
 
 @layer components {

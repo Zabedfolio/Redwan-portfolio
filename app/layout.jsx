@@ -1,5 +1,6 @@
 import { Syne, DM_Sans } from "next/font/google";
 import "./globals.css";
+import CustomCursor from "../components/ui/CustomCursor";
 
 const syne = Syne({
   subsets: ["latin"],
@@ -26,6 +27,7 @@ export default function RootLayout({ children }) {
         <link rel="icon" href="/favicon.ico" />
       </head>
       <body className={`${syne.variable} ${dmSans.variable} font-dmSans antialiased bg-[#0A0D14] text-[#F9FAFB]`}>
+        <CustomCursor />
         {children}
       </body>
     </html>
