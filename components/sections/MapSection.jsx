@@ -103,6 +103,20 @@ export default function MapSection() {
               title="Redwanul Haque Location - Chattogram, Bangladesh"
             />
 
+            {/* Center Pulsing Location Pin on the Map */}
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 pointer-events-none flex flex-col items-center">
+              <div className="relative flex items-center justify-center">
+                {/* Glowing Outer Rings */}
+                <span className="absolute animate-ping inline-flex h-12 w-12 rounded-full bg-accent/40 opacity-75" />
+                <span className="absolute animate-ping inline-flex h-24 w-24 rounded-full bg-primary/20 opacity-45 delay-300" />
+                
+                {/* Modern Location Pin Shield */}
+                <div className="relative w-12 h-12 rounded-full bg-[#0A0D14]/90 backdrop-blur-md border-2 border-accent flex items-center justify-center shadow-2xl shadow-black/80 transition-transform duration-300">
+                  <MapPin size={20} className="text-accent fill-accent/15" />
+                </div>
+              </div>
+            </div>
+
             {/* Custom map pin overlay */}
             <div className="absolute bottom-4 left-4 z-20 bg-[#0A0D14]/90 backdrop-blur-md border border-border/70 rounded-xl px-4 py-3 flex items-center gap-3 shadow-xl pointer-events-none">
               <div className="w-8 h-8 rounded-lg bg-primary/15 border border-primary/30 flex items-center justify-center flex-shrink-0">
